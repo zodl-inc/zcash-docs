@@ -169,7 +169,8 @@ rtd_pages/learning.html:
     destination: null
     type: none
     confidence: high
-    note: "https://zkp.science/--" was the zkp.science link inside an HTML
+    note: >-
+      "https://zkp.science/--" was the zkp.science link inside an HTML
       comment; the trailing "-->" is the comment terminator, not part of the
       URL. No link change needed.
 
