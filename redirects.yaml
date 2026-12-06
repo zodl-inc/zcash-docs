@@ -1,0 +1,303 @@
+# Redirect map for zcash.readthedocs.io
+#
+# Generated 2026-12-06 from a full crawl of every external URL in source/
+# plus the live sitemap (49 pages). See PR body for method.
+#
+# Fields
+#   old_path:    repo-relative source file this page is built from, plus the
+#                sitemap path it publishes as; RTD redirects match published
+#                paths (also served under /en/latest/<path>)
+#   destination: verified replacement URL (HTTP 200 checked 2026-12-06),
+#                or null when none exists
+#   type:        direct       - same resource, moved
+#                nearest      - closest live successor, not the same resource
+#                archive-only - no live successor; web.archive.org snapshot
+#                none         - nothing honest exists; do NOT install a redirect
+#   confidence:  high | medium | low
+#   note:        why this destination
+#
+# Rows with destination: null document dead links whose source text was left
+# pointing at nothing verifiable; they must NOT be installed as redirects.
+
+# --- pages with dead inbound external links, by published path -------------
+
+rtd_pages/addresses.html:
+  - external_link: https://blog.z.cash/transaction-linkability/
+    destination: https://zodl.com/transaction-linkability/
+    type: direct
+    confidence: high
+    note: blog.z.cash migrated to ZODL blog (verified 200)
+  - external_link: https://blog.z.cash/anatomy-of-zcash/
+    destination: https://zodl.com/anatomy-of-zcash/
+    type: direct
+    confidence: high
+    note: blog.z.cash migrated to ZODL blog (verified 200)
+
+rtd_pages/basics.html:
+  - external_link: https://www.zfnd.org/blog/powers-of-tau/
+    destination: https://web.archive.org/web/20250616205028/http://www.zfnd.org/blog/powers-of-tau/
+    type: archive-only
+    confidence: high
+    note: post removed from zfnd.org; verified snapshot
+
+rtd_pages/development_guidelines.html:
+  - external_link: https://ci.z.cash/ (and /homu, /queue/zcash)
+    destination: https://web.archive.org/web/20210728113320/https://ci.z.cash/
+    type: archive-only
+    confidence: low
+    note: zcashd CI retired; snapshot covers the root only, subpages fold to it
+  - external_link: https://github.com/zcash/zips/blob/master/protocol/protocol.pdf
+    destination: https://zips.z.cash/protocol/protocol.pdf
+    type: direct
+    confidence: high
+    note: canonical protocol spec site (verified 200)
+
+rtd_pages/ecosystem.html:
+  - external_link: https://zoom.us/meeting/register/tJYvcuuhpz8pGdY0qOgr1AKPhy4FAofv1Zgi
+    destination: https://web.archive.org/web/20200712123619/https://zoom.us/meeting/register/tJYvcuuhpz8pGdY0qOgr1AKPhy4FAofv1Zgi
+    type: archive-only
+    confidence: medium
+    note: registration closed
+  - external_link: https://zoom.us/webinar/register/WN_vdjDVeyMRn2BjFW80AjZcA
+    destination: https://web.archive.org/web/20221203135125/https://zoom.us/webinar/register/WN_vdjDVeyMRn2BjFW80AjZcA
+    type: archive-only
+    confidence: medium
+    note: registration closed
+  - external_link: https://zoom.us/webinar/register/WN_wnbYyNCaRzGdDJp9FAoEsg
+    destination: https://web.archive.org/web/20210123183515/https://zoom.us/webinar/register/WN_wnbYyNCaRzGdDJp9FAoEsg
+    type: archive-only
+    confidence: medium
+    note: registration closed
+
+rtd_pages/funding.html:
+  - external_link: https://grants.zfnd.org/
+    destination: https://web.archive.org/web/20230329132539/https://grants.zfnd.org/
+    type: archive-only
+    confidence: high
+    note: ZF grants platform retired (live 530)
+  - external_link: https://grants.zfnd.org/requests
+    destination: https://web.archive.org/web/20230329132539/https://grants.zfnd.org/
+    type: archive-only
+    confidence: low
+    note: snapshot of grants root, /requests not separately archived
+
+rtd_pages/insight_explorer.html:
+  - external_link: https://explorer.testnet.z.cash
+    destination: https://web.archive.org/web/20210917042740/https://explorer.testnet.z.cash/
+    type: archive-only
+    confidence: high
+    note: testnet explorer offline (TLS handshake failure)
+
+rtd_pages/install_binary_tarball.html:
+  - (no dead external links)
+
+rtd_pages/install_debian_bin_packages.html:
+  - external_link: https://apt.z.cash/
+    destination: https://web.archive.org/web/20230613134357/https://apt.z.cash/
+    type: archive-only
+    confidence: high
+    note: APT repository retired
+  - external_link: http://zcaptnv5ljsxpnjt.onion/
+    destination: null
+    type: none
+    confidence: high
+    note: Tor hidden service, unreachable and never archived
+
+rtd_pages/learning.html:
+  - external_link: http://www.craigcostello.com.au/pairings/PairingsForBeginners.pdf
+    destination: https://web.archive.org/web/20201111223457/http://www.craigcostello.com.au/pairings/PairingsForBeginners.pdf
+    type: archive-only
+    confidence: medium
+    note: author site offline
+  - external_link: https://blog.goodaudience.com/understanding-zero-knowledge-proofs-through-simple-examples-df673f796d99
+    destination: https://web.archive.org/web/20210201204502/https://blog.goodaudience.com/understanding-zero-knowledge-proofs-through-simple-examples-df673f796d99
+    type: archive-only
+    confidence: medium
+    note: Medium publication gone
+  - external_link: https://docs.google.com/document/d/1zZIbQe9dSNsTRTfpNGAsbPErwHd4ukhfJNKWo70cpHo/edit?usp=sharing
+    destination: null
+    type: none
+    confidence: high
+    note: Google Doc deleted (410); content never archived
+  - external_link: https://garethtdavies.medium.com/an-introduction-to-payment-disclosure-in-zcash-96748c209d49
+    destination: https://web.archive.org/web/20240929041708/https://garethtdavies.medium.com/an-introduction-to-payment-disclosure-in-zcash-96748c209d49
+    type: archive-only
+    confidence: medium
+    note: archived for stability (live Medium 403s bots)
+  - external_link: https://gitlab.com/zcash-docs/zcash-docs
+    destination: https://web.archive.org/web/20240226154546/https://gitlab.com/zcash-docs/zcash-docs
+    type: archive-only
+    confidence: medium
+    note: GitLab mirror removed/403
+  - external_link: https://grayscale.co/wp-content/uploads/2019/10/Grayscale-Building-Blocks-Zcash-10_2019.pdf
+    destination: https://web.archive.org/web/20200923134526/https://grayscale.co/wp-content/uploads/2019/10/Grayscale-Building-Blocks-Zcash-10_2019.pdf
+    type: archive-only
+    confidence: medium
+    note: report removed from grayscale.co
+  - external_link: https://medium.com/@linda.xie/a-beginners-guide-to-zcash-3b37190affc
+    destination: https://web.archive.org/web/20250711071216/https://medium.com/@linda.xie/a-beginners-guide-to-zcash-3b37190affc
+    type: archive-only
+    confidence: medium
+    note: archived for stability
+  - external_link: https://medium.com/amentum/the-case-for-zcash-74fe4b7fbef8
+    destination: https://web.archive.org/web/20260513043501/https://medium.com/amentum/the-case-for-zcash-74fe4b7fbef8
+    type: archive-only
+    confidence: medium
+    note: archived for stability
+  - external_link: https://messari.io/asset/zcash/profile
+    destination: https://web.archive.org/web/20221031120928/https://messari.io/asset/zcash/profile
+    type: archive-only
+    confidence: medium
+    note: profile page removed from Messari
+  - external_link: https://nakamoto.com/zcash-the-https-of-blockchains/
+    destination: null
+    type: none
+    confidence: high
+    note: site restructured; article never archived
+  - external_link: https://smeiklej.com/files/usenix18.pdf
+    destination: https://web.archive.org/web/20251113151658/https://smeiklej.com/files/usenix18.pdf
+    type: archive-only
+    confidence: medium
+    note: PDF removed from author site
+  - external_link: https://zcashco.atlassian.net/wiki/spaces/EN/pages/43647135/Shielded+Zcash+Reading+List
+    destination: null
+    type: none
+    confidence: high
+    note: Atlassian wiki deleted; not archived
+  - external_link: https://zkp.science/--
+    destination: https://zkp.science/
+    type: nearest
+    confidence: high
+    note: trailing "--" typo link; site root alive (verified 200)
+
+rtd_pages/lightclient_support.html:
+  - external_link: https://github.com/zcash/ZcashLightClientKit/blob/master/CONTIBUTING.md
+    destination: https://github.com/zcash/zcash-swift-wallet-sdk/blob/main/CONTRIBUTING.md
+    type: direct
+    confidence: high
+    note: repo renamed zcash-swift-wallet-sdk; typo CONTIBUTING fixed (verified 200)
+  - external_link: https://github.com/zcash/zcash-android-wallet-sdk/tree/master/samples/demo-app
+    destination: https://github.com/zcash/zcash-android-wallet-sdk/tree/main
+    type: nearest
+    confidence: medium
+    note: demo-app sample removed; repo main tree verified 200
+
+rtd_pages/logging_categories.html:
+  - external_link: https://garethtdavies.medium.com/an-introduction-to-payment-disclosure-in-zcash-96748c209d49
+    destination: https://web.archive.org/web/20240929041708/https://garethtdavies.medium.com/an-introduction-to-payment-disclosure-in-zcash-96748c209d49
+    type: archive-only
+    confidence: medium
+    note: see learning.html row
+
+rtd_pages/macOS-build.html:
+  - external_link: https://raw.githubusercontent.com/Homebrew/install/master/install
+    destination: https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
+    type: direct
+    confidence: high
+    note: branch renamed master->HEAD, file renamed install.sh (verified 200)
+
+rtd_pages/nu_dev_guide.html:
+  - external_link: https://github.com/zcash/zips/blob/master/zip-0032.rst
+    destination: https://zips.z.cash/zip-0032
+    type: direct
+    confidence: high
+    note: ZIPs moved to zips.z.cash viewer (verified 200)
+  - external_link: .../zip-0143.rst -> https://zips.z.cash/zip-0143 (direct/high)
+  - external_link: .../zip-0200.rst -> https://zips.z.cash/zip-0200 (direct/high)
+  - external_link: .../zip-0201.rst -> https://zips.z.cash/zip-0201 (direct/high)
+  - external_link: .../zip-0202.rst -> https://zips.z.cash/zip-0202 (direct/high)
+  - external_link: .../zip-0203.rst -> https://zips.z.cash/zip-0203 (direct/high)
+  - external_link: .../zip-0206.rst -> https://zips.z.cash/zip-0206 (direct/high)
+  - external_link: .../zip-0208.rst -> https://zips.z.cash/zip-0208 (direct/high)
+  - external_link: .../zip-0243.rst -> https://zips.z.cash/zip-0243 (direct/high)
+
+rtd_pages/raspi-build.html:
+  - external_link: http://www.raspberry.pi.com/software
+    destination: https://www.raspberrypi.com/software/
+    type: nearest
+    confidence: high
+    note: original is a typo-domain; canonical vendor page (canonical/live; 403 to plain bots)
+
+rtd_pages/sapling_turnstile.html:
+  - external_link: https://blog.z.cash/anatomy-of-zcash/ -> https://zodl.com/anatomy-of-zcash/ (direct/high)
+  - external_link: https://blog.z.cash/sapling-addresses-turnstile-migration/ -> https://zodl.com/sapling-addresses-turnstile-migration/ (direct/high)
+  - external_link: https://blog.z.cash/transaction-linkability/ -> https://zodl.com/transaction-linkability/ (direct/high)
+  - external_link: https://github.com/zcash/zips/blob/master/zip-0308.rst -> https://zips.z.cash/zip-0308 (direct/high)
+
+rtd_pages/shield_coinbase.html:
+  - external_link: https://explorer.testnet.z.cash/block/0050552a...d03 and /tx/cf4f3da2...
+    destination: https://web.archive.org/web/20210917042740/https://explorer.testnet.z.cash/
+    type: archive-only
+    confidence: low
+    note: specific block/tx pages not archived; root snapshot only
+
+rtd_pages/supported_platform_policy.html:
+  - external_link: https://tahoe-lafs.org/trac/tahoe-lafs/wiki/BuildbotPolicy
+    destination: https://web.archive.org/web/20251023010755/https://tahoe-lafs.org/trac/tahoe-lafs/wiki/BuildbotPolicy
+    type: archive-only
+    confidence: medium
+    note: Trac wiki intermittently unreachable
+
+rtd_pages/testnet_guide.html:
+  - external_link: https://faucet.zecpages.com/
+    destination: https://web.archive.org/web/20240826074116/http://faucet.zecpages.com/
+    type: archive-only
+    confidence: high
+    note: faucet offline
+
+rtd_pages/ux_wallet_checklist.html:
+  - external_link: https://blog.z.cash/encrypted-memo-field/ -> https://zodl.com/encrypted-memo-field/ (direct/high)
+  - external_link: https://blog.z.cash/transaction-linkability/ -> https://zodl.com/transaction-linkability/ (direct/high)
+  - external_link: https://blog.z.cash/viewing-keys-selective-disclosure/ -> https://zodl.com/viewing-keys-selective-disclosure/ (direct/high)
+  - external_link: https://github.com/zcash/zips/blob/master/zip-0203.rst -> https://zips.z.cash/zip-0203 (direct/high)
+
+rtd_pages/zcash_mining_guide.html:
+  - external_link: https://hashrateindex.com/farms
+    destination: https://web.archive.org/web/20230330145151/https://hashrateindex.com/farms
+    type: archive-only
+    confidence: medium
+    note: page removed
+  - external_link: https://mining.luxor.tech/
+    destination: https://web.archive.org/web/20230227231519/https://mining.luxor.tech/
+    type: archive-only
+    confidence: high
+    note: Luxor Zcash mining docs retired
+  - external_link: https://www.poolwatch.io/coin/zcash
+    destination: https://web.archive.org/web/20220816035443/https://www.poolwatch.io/coin/zcash
+    type: archive-only
+    confidence: medium
+    note: site 403/offline
+
+rtd_pages/zcashd.html:
+  - external_link: https://faucet.zecpages.com/
+    destination: https://web.archive.org/web/20240826074116/http://faucet.zecpages.com/
+    type: archive-only
+    confidence: high
+    note: faucet offline
+
+rtd_pages/zig.html:
+  - external_link: https://speed.z.cash/
+    destination: https://web.archive.org/web/20191114133844/https://speed.z.cash/
+    type: archive-only
+    confidence: high
+    note: benchmark site retired (live 530)
+
+ntemplates/breadcrumbs.html (renders on every page):
+  - external_link: https://forms.gle/5QpmMRjwvuNc5yNr6
+    destination: null
+    type: none
+    confidence: medium
+    note: contact form closed (404) and not archived
+
+index.html:
+  - (no dead external links)
+
+# --- all other sitemap pages ----------------------------------------------
+# genindex.html, search.html and the remaining rtd_pages/* contain only
+# external links that verified alive on 2026-12-06 (192 of 253 unique URLs;
+# the remainder are rate-limit false negatives on Wikipedia/Messari/zcha.in
+# which are alive in browsers and were left untouched).
+#
+# Language variants: RTD serves /en/latest/<path>; redirects configured with
+# "exact" match type cover both /latest/<path> and the doubled legacy
+# /en/latest/en/<path> forms only if installed as prefix rules (below).

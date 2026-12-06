@@ -102,3 +102,26 @@ You can find the generated root html file in ```./build/html/``` as ```index.htm
 This non-local implementation of Zcash ReadtheDocs found [here](http://zcash.readthedocs.io/en/latest/index.html)
 
 The dashboard corresponding to this environment is located [here](https://readthedocs.org/projects/zcash/)
+
+## Redirect map (`redirects.yaml`)
+
+`redirects.yaml` at the repo root maps dead external links and documents
+replacement targets (direct, nearest-successor, or web.archive.org-only).
+It is a documentation artifact, not a config any tool consumes automatically.
+
+Installing redirects in Read the Docs (admin-only):
+
+1. In the RTD dashboard open the project → **Rules** (under the domain /
+   redirects section). RTD supports two rule types: **exact** (one path →
+   one target) and **prefix** (path prefix → target).
+2. For single pages use an *exact* rule with the page path as published
+   under `/en/latest/...` as the source.
+3. For the legacy doubled paths (`/en/latest/en/...`, see the sitemap fix)
+   or whole directories, use a *prefix* rule.
+4. Exact rules take precedence over prefix rules; order prefix rules from
+   most specific to least specific.
+
+Access note: **nobody currently on the project has RTD admin access**, so
+none of these rules can be installed today. They require an admin of the
+`zcash` project on readthedocs.org to enter them manually (RTD has no
+redirect-as-code import).
