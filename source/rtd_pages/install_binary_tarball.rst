@@ -32,9 +32,9 @@ Import it with:
 
 .. code-block:: bash
 
-   wget -qO - https://apt.z.cash/zcash.asc | gpg --import
+   wget -qO - https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc | gpg --import
 
-The combined keyring served at ``https://apt.z.cash/zcash.asc`` contains both
+The combined keyring served at ``https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc`` contains both
 the legacy ECC key (for verifying older releases) and the ZODL key (required
 for v6.12.2+).
 

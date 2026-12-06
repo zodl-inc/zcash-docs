@@ -32,11 +32,11 @@ Next add the ZODL signing key to apt's trusted keyring:
 
 .. code-block:: bash
 
-   wget -qO - https://apt.z.cash/zcash.asc | sudo gpg --dearmor -o /usr/share/keyrings/zcash.gpg
+   wget -qO - https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc | sudo gpg --dearmor -o /usr/share/keyrings/zcash.gpg
 
 ``Key fingerprint = 0338 34DD 49DE CF9D BB99 34BC 6C93 CA8E 58E2 6AB1``  (ZODL, ``sysadmin@zodl.com``)
 
-The keyring served at ``https://apt.z.cash/zcash.asc`` contains both the ZODL
+The keyring served at ``https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc`` contains both the ZODL
 key (used to sign v6.12.2 and later) and the legacy ECC key (needed only to
 verify older releases until it is revoked on 2026-06-23).
 
@@ -50,13 +50,13 @@ Add the repository to your Bullseye sources:
 
 .. code-block:: bash
 
-   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/zcash.gpg] https://apt.z.cash/ bullseye main" | sudo tee /etc/apt/sources.list.d/zcash.list
+   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/zcash.gpg] https://web.archive.org/web/20230613134357/https://apt.z.cash/ bullseye main" | sudo tee /etc/apt/sources.list.d/zcash.list
 
 Or add the repository to your Bookworm sources:
 
 .. code-block:: bash
 
-   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/zcash.gpg] https://apt.z.cash/ bookworm main" | sudo tee /etc/apt/sources.list.d/zcash.list
+   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/zcash.gpg] https://web.archive.org/web/20230613134357/https://apt.z.cash/ bookworm main" | sudo tee /etc/apt/sources.list.d/zcash.list
 
 Update the cache of sources and install Zcash:
 
@@ -84,7 +84,7 @@ signed with the ZODL key (subkey ``7F4BBBBA23F0617F``, primary
 
 .. code-block:: bash
 
-   wget -qO - https://apt.z.cash/zcash.asc | sudo gpg --dearmor -o /usr/share/keyrings/zcash.gpg
+   wget -qO - https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc | sudo gpg --dearmor -o /usr/share/keyrings/zcash.gpg
    # If you previously added the key via apt-key, also remove the old entry:
    sudo apt-key del B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE 2>/dev/null || true
    sudo apt-get update
@@ -95,7 +95,7 @@ new keyring:
 
 .. code-block:: bash
 
-   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/zcash.gpg] https://apt.z.cash/ bookworm main" | sudo tee /etc/apt/sources.list.d/zcash.list
+   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/zcash.gpg] https://web.archive.org/web/20230613134357/https://apt.z.cash/ bookworm main" | sudo tee /etc/apt/sources.list.d/zcash.list
 
 For any other signing key issues see :ref:`updating_signing_keys`.
 
@@ -151,7 +151,7 @@ Then retrieve the updated key:
 
 .. code-block:: bash
 
-   wget -qO - https://apt.z.cash/zcash.asc | gpg --import
+   wget -qO - https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc | gpg --import
    gpg --export B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE | sudo apt-key add -
 
 Then update the list again:
@@ -189,14 +189,14 @@ Then retrieve new key:
 
 .. code-block:: bash
 
-   wget -qO - https://apt.z.cash/zcash.asc | gpg --import
+   wget -qO - https://web.archive.org/web/20230613134357/https://apt.z.cash/zcash.asc | gpg --import
    gpg --export B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE | sudo apt-key add -
 
 Re-get the apt info:
 
 .. code-block:: bash
 
-    echo "deb [arch=amd64] https://apt.z.cash/ bullseye main" | sudo tee /etc/apt/sources.list.d/zcash.list
+    echo "deb [arch=amd64] https://web.archive.org/web/20230613134357/https://apt.z.cash/ bullseye main" | sudo tee /etc/apt/sources.list.d/zcash.list
 
 Then update the list again:
 

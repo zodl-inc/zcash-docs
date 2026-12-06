@@ -7,7 +7,7 @@ Zcash Mining Guide
 
 Welcome! Want to earn Zcash while strengthening the security of the Zcash network? Whether you are a hobbyist or a professional, mining is a great way to do it. Given the current network difficulty you must use an ASIC to mine Zcash.
 
-Thanks to `Luxor <https://mining.luxor.tech/>`_ for assistance with this mining guide. 
+Thanks to `Luxor <https://web.archive.org/web/20230227231519/https://mining.luxor.tech/>`_ for assistance with this mining guide. 
 
 In this guide we cover:
 
@@ -66,7 +66,7 @@ Some miners host ASICs in their own home if they have a good shed or basement. T
 
 Depending on the considerations above and your electricity rate, it could make sense to send your ASICs to a mining hosting site. The hosting business takes a “hosting fee” in return for setup, ensuring proper operations, electricity and ongoing maintenance.
 
-There are many hosting options available in the US and Canada which can be found in a database `here <https://hashrateindex.com/farms>`_. This database contains some of the top facilities like Blockware, Compute North, Core Scientific, Frontier, Box Miner, and many more.  Please make sure to do your own research before making any decision on engaging a colocation business.
+There are many hosting options available in the US and Canada which can be found in a database `here <https://web.archive.org/web/20230330145151/https://hashrateindex.com/farms>`_. This database contains some of the top facilities like Blockware, Compute North, Core Scientific, Frontier, Box Miner, and many more.  Please make sure to do your own research before making any decision on engaging a colocation business.
 
 ASIC setup
 ----------
@@ -84,7 +84,7 @@ Joining a mining pool
 
 * **Joining a pool**: We highly recommend joining a mining pool rather than mining solo. It provides a more steady income stream based on the hash rate contributed, rather than only getting paid when your ASIC mines a block. 
 
-	In choosing a mining pool, you can consider the size of the pool, payout methods (PPS vs PPLNS), pool fee, geographic location of the pool, ping time to the server, user interface, statistics / data, and customer support. Ultimately you want to find a pool that can be trusted, has high payouts and a great user experience. A list of pools can be found `here <https://www.poolwatch.io/coin/zcash>`_. 
+	In choosing a mining pool, you can consider the size of the pool, payout methods (PPS vs PPLNS), pool fee, geographic location of the pool, ping time to the server, user interface, statistics / data, and customer support. Ultimately you want to find a pool that can be trusted, has high payouts and a great user experience. A list of pools can be found `here <https://web.archive.org/web/20220816035443/https://www.poolwatch.io/coin/zcash>`_. 
 
 * **Completing Configuration**: Once you have created a user account with a chosen mining pool, you will need to complete the setup process at the specific mining pool so that the ASIC is registered as a mining participant in the mining pool. We recommend that you contact the chosen mining pool directly with any assistance. 
 
