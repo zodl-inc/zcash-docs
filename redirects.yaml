@@ -165,7 +165,10 @@ rtd_pages/learning.html:
     type: none
     confidence: high
     note: Atlassian wiki deleted; not archived
-  - external_link: (none - false positive)
+  # false positive: the learning.md line was `<!-- https://zkp.science/-->`,
+  # an HTML comment, and the crawl mistook the trailing "-->" of the comment
+  # terminator for part of the URL. No honest link change existed; the
+  # unterminated-comment typo in learning.md was fixed separately.
     destination: null
     type: none
     confidence: high
