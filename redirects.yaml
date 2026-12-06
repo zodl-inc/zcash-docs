@@ -93,10 +93,11 @@ rtd_pages/install_binary_tarball.html:
 
 rtd_pages/install_debian_bin_packages.html:
   - external_link: https://apt.z.cash/
-    destination: https://web.archive.org/web/20230613134357/https://apt.z.cash/
-    type: archive-only
-    confidence: high
-    note: APT repository retired
+    destination: null
+    type: none
+    confidence: medium
+    note: root URL intermittently unreachable/5xx to crawlers, but
+      apt.z.cash/dists/* and /zcash.asc verify 200 - repo is alive; no redirect
   - external_link: http://zcaptnv5ljsxpnjt.onion/
     destination: null
     type: none
@@ -164,11 +165,13 @@ rtd_pages/learning.html:
     type: none
     confidence: high
     note: Atlassian wiki deleted; not archived
-  - external_link: https://zkp.science/--
-    destination: https://zkp.science/
-    type: nearest
+  - external_link: (none - false positive)
+    destination: null
+    type: none
     confidence: high
-    note: trailing "--" typo link; site root alive (verified 200)
+    note: "https://zkp.science/--" was the zkp.science link inside an HTML
+      comment; the trailing "-->" is the comment terminator, not part of the
+      URL. No link change needed.
 
 rtd_pages/lightclient_support.html:
   - external_link: https://github.com/zcash/ZcashLightClientKit/blob/master/CONTIBUTING.md
@@ -298,6 +301,6 @@ index.html:
 # the remainder are rate-limit false negatives on Wikipedia/Messari/zcha.in
 # which are alive in browsers and were left untouched).
 #
-# Language variants: RTD serves /en/latest/<path>; redirects configured with
-# "exact" match type cover both /latest/<path> and the doubled legacy
-# /en/latest/en/<path> forms only if installed as prefix rules (below).
+# Language variants: RTD serves /en/latest/<path>. Exact rules match the
+# versioned path; use prefix rules to also cover the doubled legacy
+# /en/latest/en/<path> forms (see the sitemap-fix PR).

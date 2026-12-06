@@ -10,7 +10,7 @@ Note that this list is open source; please [suggest changes on Gitlab](https://w
 
 <!--Internal ECC reading list: https://zcashco.atlassian.net/wiki/spaces/EN/pages/43647135/Shielded+Zcash+Reading+List  -->
 
-<!-- https://zkp.science/>
+<!-- https://zkp.science/ -->
 
 ## Videos 
 * Coinbase Earn Video series:[Intro](https://www.youtube.com/watch?v=VHkZnuM-VLE), [Privacy](https://www.youtube.com/watch?v=SAbbEJzsJB0), [Tech](https://www.youtube.com/watch?v=4k5nI-ajDxk)
