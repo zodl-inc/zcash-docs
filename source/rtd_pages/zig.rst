@@ -72,4 +72,4 @@ References
 
 :fa:`arrow-circle-right` `Bitcoin RPC reference <https://bitcoin.org/en/developer-reference#remote-procedure-calls-rpcs>`_ and `Bitcoin API calls <https://bitcoin.org/en/developer-reference#rpc-quick-reference>`_
 
-:fa:`arrow-circle-right` `Zcash benchmarking site <https://speed.z.cash/>`_
+:fa:`arrow-circle-right` `Zcash benchmarking site <https://web.archive.org/web/20191114133844/https://speed.z.cash/>`_
