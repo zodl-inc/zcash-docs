@@ -5,7 +5,7 @@
 Development Guidelines
 ======================
 
-The Zcash repository, https://github.com/zcash/zcash, is a fork of `Bitcoin Core <https://github.com/bitcoin/bitcoin>`_ release 0.11.2 (some upstream PRs merged in). It implements the `Zcash protocol <https://github.com/zcash/zips/blob/master/protocol/protocol.pdf>`_ and a few other distinct features.
+The Zcash repository, https://github.com/zcash/zcash, is a fork of `Bitcoin Core <https://github.com/bitcoin/bitcoin>`_ release 0.11.2 (some upstream PRs merged in). It implements the `Zcash protocol <https://zips.z.cash/protocol/protocol.pdf>`_ and a few other distinct features.
 
 Zcash Github Workflow
 ---------------------
@@ -300,7 +300,7 @@ Deploy / Merge PR
       * ``rollup`` this is like ``r+`` but for insignificant changes. Use this when we want to test a bunch of merges at once to save Buildbot time.
         (In practice we don't often use ``rollup``.)
 
-   More instructions are found here: https://ci.z.cash/homu
+   More instructions are found here: https://web.archive.org/web/20210728113320/https://ci.z.cash/
 
 
 Once you have addressed the comments in your PR, and it has received two *ACKs* 
@@ -445,9 +445,9 @@ RPC tests are implemented in Python under the qa/rpc-tests/ directory.
 Continuous Integration
 ----------------------
 
-:fa:`arrow-circle-right` `Buildbot <https://ci.z.cash/>`_
+:fa:`arrow-circle-right` `Buildbot <https://web.archive.org/web/20210728113320/https://ci.z.cash/>`_
 
-:fa:`arrow-circle-right` `Homu <https://ci.z.cash/queue/zcash>`_
+:fa:`arrow-circle-right` `Homu <https://web.archive.org/web/20210728113320/https://ci.z.cash/>`_
 
 Release Versioning
 ------------------

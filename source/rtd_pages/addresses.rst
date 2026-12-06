@@ -116,7 +116,7 @@ Checking the Value Pool Totals
 
 It's possible to use your own node to check the total value in each shielded value pool  with a single RPC call to `getblockchaininfo`. One way to issue that is to call ``zcash-cli getblockchaininfo`` on a computer running a properly-functioning zcashd. The resulting JSON blob contains the perceived totals in the valuePool field. If the value corresponding with the "monitored" json key within the "Sprout" or "Sapling" entries are true, then your values for the pools are correct. If either of them are false, then your figures are wrong and you shouldn't rely on them, and you will need to reindex your node with ``zcashd -reindex`` to turn "monitored" to "true" at which point you can trust those figures.
 
-The value pools are also monitored at the third-party website `zcha.in <https://zcha.in/statistics/network>`_.
+The value pools are also monitored at the third-party website `zcha.in <https://web.archive.org/web/20230118233658/https://zcha.in/statistics/network>`_.
 
 Turnstiles
 ----------
@@ -135,8 +135,8 @@ Additional Reading
 
 :fa:`arrow-circle-right` `Privacy Considerations for Official Zcash Software & Third-Party Wallets <https://z.cash/support/security/privacy-security-recommendations/>`_
     
-:fa:`arrow-circle-right` `Anatomy of a Zcash Transaction <https://blog.z.cash/anatomy-of-zcash/>`_
+:fa:`arrow-circle-right` `Anatomy of a Zcash Transaction <https://zodl.com/anatomy-of-zcash/>`_
 
-:fa:`arrow-circle-right` `Transaction Linkability <https://blog.z.cash/transaction-linkability/>`_
+:fa:`arrow-circle-right` `Transaction Linkability <https://zodl.com/transaction-linkability/>`_
 
 :fa:`arrow-circle-right` `Selective Disclosure & Shielded Viewing Keys <https://z.cash/blog/viewing-keys-selective-disclosure/>`_

@@ -6,7 +6,7 @@ Currently, ZF Grants are used to fund community contributions. After the Canopy 
 
 ## ZF Grants 
 
-The Zcash Foundation funds Zcash development, research, and other ecosystem projects through a platform called [ZF Grants](https://grants.zfnd.org/). Submit your idea there to get funding. If you don't have an idea of your own, there is an [open requests-for-proposals](https://grants.zfnd.org/requests) listed on the ZF Grants website.
+The Zcash Foundation funds Zcash development, research, and other ecosystem projects through a platform called [ZF Grants](https://web.archive.org/web/20230329132539/https://grants.zfnd.org/). Submit your idea there to get funding. If you don't have an idea of your own, there is an [open requests-for-proposals](https://web.archive.org/web/20230329132539/https://grants.zfnd.org/) listed on the ZF Grants website.
 
 ZF Grants is similar to Kickstarter. But instead of using fiat money, users can pledge $ZEC to projects that grow or strengthen the Zcash ecosystem. The Foundation will evaluate proposed projects on a rolling basis and choose which ones to sponsor. We are able to match funds or attach a bounty payment to a given campaign. But you can also fund a project solely through the contributions of… anyone!
 

@@ -5,7 +5,7 @@
 Supported Platform Policy
 =========================
 
-Our supported platforms policy is as follows, largely inspired by the `Tahoe-LAFS Buildbot policy <https://tahoe-lafs.org/trac/tahoe-lafs/wiki/BuildbotPolicy>`_
+Our supported platforms policy is as follows, largely inspired by the `Tahoe-LAFS Buildbot policy <https://web.archive.org/web/20251023010755/https://tahoe-lafs.org/trac/tahoe-lafs/wiki/BuildbotPolicy>`_
 
 - A supported platform must have a Buildbot builder which builds and runs all tests.
 

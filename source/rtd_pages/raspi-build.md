@@ -11,7 +11,7 @@ The recommended OS for a Pi-based Zcashd full node is Ubuntu. If you intend to a
 
 
 # Install Clean OS
-The Raspberry Pi Imager provides a simple interface to select and install the OS using a Windows or Mac. (http://www.raspberry.pi.com/software)
+The Raspberry Pi Imager provides a simple interface to select and install the OS using a Windows or Mac. (https://www.raspberrypi.com/software/)
 
 Once the Imager completes the OS write to the Micro SD card, insert the card into the Pi and power it on. It is recommended to have a hardwired Ethernet connection.
 

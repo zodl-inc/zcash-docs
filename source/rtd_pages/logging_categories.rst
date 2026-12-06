@@ -30,7 +30,7 @@ Logging Categories
    * - ``net``
      - Logging related to network data incoming and outgoing.
    * - ``paymentdisclosure``
-     - Logging related to `disclosing the details of a shielded payment <https://garethtdavies.medium.com/an-introduction-to-payment-disclosure-in-zcash-96748c209d49>`_.
+     - Logging related to `disclosing the details of a shielded payment <https://web.archive.org/web/20240929041708/https://garethtdavies.medium.com/an-introduction-to-payment-disclosure-in-zcash-96748c209d49>`_.
    * - ``pow``
      - Logging related to the Equihash Proof-of-Work algorithm.
    * - ``proxy``

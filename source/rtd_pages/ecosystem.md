@@ -11,9 +11,9 @@ Here's where to find us, and interact with us. Hope to see you soon!
 
 ## Regular Events
 * [Zcon](https://www.zfnd.org/zcon/): Yearly Zcash in-person conference, usually around June.
-* [Zeal call](https://zoom.us/webinar/register/WN_wnbYyNCaRzGdDJp9FAoEsg): Monthly general call with updates and featured speakers.
-* [Gardening club](https://zoom.us/meeting/register/tJYvcuuhpz8pGdY0qOgr1AKPhy4FAofv1Zgi): Monthly round robin presentations of Zcash open source projects.
-* [Arborist call](https://zoom.us/webinar/register/WN_vdjDVeyMRn2BjFW80AjZcA): A monthly call about protocol development.
+* [Zeal call](https://web.archive.org/web/20210123183515/https://zoom.us/webinar/register/WN_wnbYyNCaRzGdDJp9FAoEsg): Monthly general call with updates and featured speakers.
+* [Gardening club](https://web.archive.org/web/20200712123619/https://zoom.us/meeting/register/tJYvcuuhpz8pGdY0qOgr1AKPhy4FAofv1Zgi): Monthly round robin presentations of Zcash open source projects.
+* [Arborist call](https://web.archive.org/web/20221203135125/https://zoom.us/webinar/register/WN_vdjDVeyMRn2BjFW80AjZcA): A monthly call about protocol development.
 
 ## Discussion
 * [Discord]https://discord.gg/GGtsUzyp): The place everyone is at! Casual chat with ECC, ZF, and the community.

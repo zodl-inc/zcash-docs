@@ -15,7 +15,7 @@ Currently, the only way to install Zcashd & Zcash-cli on macOS is to build from 
           ```
       * Homebrew: 
           ```
-          /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+          /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
           ```
       * Packages: 
           ```
