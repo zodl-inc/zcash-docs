@@ -13,7 +13,7 @@ Use an address persistently for each use
     Use an address like how you would use different bank accounts (spending, saving, 
     business spending). Transparent addresses aren’t private, so we 
     urge users to keep this in mind. We discourage using a new transparent address for each 
-    transaction; this only provides a `false sense of privacy <https://blog.z.cash/transaction-linkability/>`_ .
+    transaction; this only provides a `false sense of privacy <https://zodl.com/transaction-linkability/>`_ .
     Shielded addresses maintain the privacy of transactions, there is no added benefit of using a 
     new shielded address per transaction.
 
@@ -63,7 +63,7 @@ Do not differentiate between types of transactions
     ability to send to/from a combination of shielded and transparent addresses.
 
 Use the default transaction expiry time 
-    Transaction expiry (see ZIP `here <https://github.com/zcash/zips/blob/master/zip-0203.rst>`_) is set 
+    Transaction expiry (see ZIP `here <https://zips.z.cash/zip-0203>`_) is set 
     to 20 blocks by default, which is ~1 hour. Use this default global runtime option so Zcash users can 
     develop a consistent expectation of when Zcash transactions expire. We don’t support expiry time as 
     a per-transaction runtime option.
@@ -85,7 +85,7 @@ Viewing Keys
 ++++++++++++
 
 Use viewing keys for watch only wallets
-    Share a `viewing key <https://blog.z.cash/viewing-keys-selective-disclosure/>`_ with yourself to create a 
+    Share a `viewing key <https://zodl.com/viewing-keys-selective-disclosure/>`_ with yourself to create a 
     wallet that tracks your funds while keeping your main funds offline. Watch-only wallets are the first 
     application of viewing keys; we exploring additional use cases as well.
 
@@ -101,7 +101,7 @@ Memo Fields
 +++++++++++
 
 Show the memo field in the UI
-    Even if the `memo field <https://blog.z.cash/encrypted-memo-field/>`_ is empty, show that 
+    Even if the `memo field <https://zodl.com/encrypted-memo-field/>`_ is empty, show that 
     the field is empty rather than removing it from the UI. This is a good nudge to remind users 
     that a memo field exists.
 

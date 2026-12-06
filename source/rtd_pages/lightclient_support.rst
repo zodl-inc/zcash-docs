@@ -31,7 +31,7 @@ We maintain a SDK that allows for wallet functionalities (address management, se
 **Resources**
 
 * `Android SDK source code <https://github.com/zcash/zcash-android-wallet-sdk>`_
-* `Android Demo app <https://github.com/zcash/zcash-android-wallet-sdk/tree/master/samples/demo-app>`_ 
+* `Android Demo app <https://github.com/zcash/zcash-android-wallet-sdk/tree/main>`_ 
 *  `Android API docs <../android/zcash-android-wallet-sdk/index.html>`_ 
 
  
@@ -68,4 +68,4 @@ Originally built 2019, and is not actively maintained: https://github.com/str4d/
 References 
 ----------
 * `Light client threat model <wallet_threat_model.html>`_
-* `Contributing guidelines <https://github.com/zcash/ZcashLightClientKit/blob/master/CONTIBUTING.md>`_
+* `Contributing guidelines <https://github.com/zcash/zcash-swift-wallet-sdk/blob/main/CONTRIBUTING.md>`_

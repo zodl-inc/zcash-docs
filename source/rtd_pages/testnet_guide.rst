@@ -20,4 +20,4 @@ Using
 -----
 
 :fa:`arrow-circle-right` Obtain testnet coins (TAZ)
-    Join our `Discord Support <https://discord.gg/GGtsUzyp>`_ and ask how to obtain some TAZ or try a `faucet <https://faucet.zecpages.com/>`_ 
+    Join our `Discord Support <https://discord.gg/GGtsUzyp>`_ and ask how to obtain some TAZ or try a `faucet <https://web.archive.org/web/20240826074116/http://faucet.zecpages.com/>`_ 

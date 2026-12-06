@@ -27,7 +27,7 @@ doesn't show some of the example command results, when the purpose is to
 illustrate how parameters can be specified.
 
 You can search for the transactions and addresses used in these examples
-using an existing testnet block explorer such as https://explorer.testnet.z.cash
+using an existing testnet block explorer such as https://web.archive.org/web/20210917042740/https://explorer.testnet.z.cash/
 so you can see the correspondence between the RPC results and the block
 explorer results.
 
