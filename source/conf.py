@@ -178,6 +178,11 @@ texinfo_documents = [
 # Set the value of html_baseurl for sphinx_sitemap
 html_baseurl = 'https://zcash.readthedocs.io/en/latest/'
 
+# html_baseurl already includes the RTD language/version prefix (/en/latest/),
+# so the default "{lang}{version}{link}" scheme would double it (sphinx-sitemap
+# inserts config.language, which Sphinx defaults to 'en').
+sitemap_url_scheme = "{link}"
+
 # Add additional JS files
 def setup(app):
     app.add_js_file('//cdn.transifex.com/live.js')
