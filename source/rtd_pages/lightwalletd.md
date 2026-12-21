@@ -20,6 +20,14 @@ You will need root (`sudo`) permissions. Install these if you haven't already:
 
 Start zcashd on either testnet or mainnet and wait for it to finish syncing with the network.
 
+lightwalletd can also use a [Zebra](https://github.com/ZcashFoundation/zebra) (`zebrad`) or
+[Zakura](https://github.com/zakura-core/zakura) full node as its backend instead of zcashd.
+Recent lightwalletd releases (v0.6.2 through v0.7.0) detect the backend from the node's
+subversion string (`/Zebra:`, `/Zakura:`, or `/MagicBean:` for zcashd) and refer to zcashd
+as deprecated. Zakura is a Zcash full node forked from Zebra. To use zebrad, enable its
+JSON-RPC server as described in the [lightwalletd README](https://github.com/zcash/lightwalletd#zebrad);
+the steps below use zcashd and the older `v0.4.2` image.
+
 The lightwalletd maintains some on-disk state (database) that must persist across restarts.
 Create a directory to contain this state; you can choose any name (adjust below) but it needs
 this particular user ID, 2002, as its owner:
